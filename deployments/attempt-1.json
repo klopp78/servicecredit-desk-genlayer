@@ -1,0 +1,293 @@
+{
+  "chain_id": 61999,
+  "contract": "0x80eC5C5A6C555a601262497a4628090E7D7E227a",
+  "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+  "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+  "scope": "Controlled fictional SLA demonstration, both operator-owned wallets. Not real incident data, users or mainnet assets.",
+  "transactions": [
+    {
+      "method": "create_agreement",
+      "label": "positive",
+      "hash": "0xe3be9dbcfb8ad2036de6b12ccd48552f874eb3dc9322aa15d24f52bb39aacc31",
+      "fee_budget_wei": "378548400010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "1000000000000000",
+      "fees": {
+        "deposit": "378548400010352",
+        "userValue": "1000000000000000",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94637100000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78640250000000",
+          "storageFeeUsed": "12250000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "3",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "3",
+              "maxValidatorTimeunits": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "accept_agreement",
+      "label": "positive",
+      "hash": "0x31b60c1aa62fc7ceca0ff8b5fe25ea72e720070cfbddc7815a6822b777fcb003",
+      "fee_budget_wei": "378538800010352",
+      "sender": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "378538800010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94634700000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78638250000000",
+          "storageFeeUsed": "10250000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "3",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "3",
+              "maxValidatorTimeunits": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "file_claim",
+      "label": "positive",
+      "hash": "0xb52539739469a9eba61a7a5b69a9a3d12d32f38bc7b98eb7291c8eee3463c5c5",
+      "fee_budget_wei": "378547200010352",
+      "sender": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "378547200010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94636800000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78640000000000",
+          "storageFeeUsed": "12000000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "5",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "5",
+              "maxValidatorTimeunits": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "assess_claim",
+      "label": "initial",
+      "hash": "0xe7212969f10541c9212bd6459b1277c89e9eebd60108d1ed27375e3178b3cc1e",
+      "fee_budget_wei": "399876000010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "399876000010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "99969000000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "83083500000000",
+          "storageFeeUsed": "31500000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "2",
+          "validatorTimeunitsUsed": "10",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "2",
+              "validatorTimeunits": "10",
+              "maxValidatorTimeunits": "3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "challenge_claim",
+      "label": "positive",
+      "hash": "0x24fa240f12987fc15b3aedf12787d3f2ab8134091ac0f69bcc598b1415eb446b",
+      "fee_budget_wei": "378649200010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "378649200010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94662300000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78661250000000",
+          "storageFeeUsed": "33250000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "5",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "5",
+              "maxValidatorTimeunits": "2"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "step": "challenged",
+  "refs": [
+    {
+      "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json",
+      "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7"
+    }
+  ],
+  "terms": {
+    "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+    "service": "ServiceCredit Demo API",
+    "definition": "All requests to the named API fail due to service unavailability. Planned maintenance and degraded-but-available operation do not qualify.",
+    "period_start": 1797368400,
+    "period_end": 1797521742,
+    "threshold_seconds": 600,
+    "sources": [
+      "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+    ],
+    "challenge_seconds": 600
+  },
+  "nonce": "controlled-sdk-20261216-1",
+  "agreement_id": "sla_3b7a55e8d510eba9337d6cc2a227a497067db6c99a49822118209aa876c40179",
+  "pending": {
+    "method": "assess_claim",
+    "label": "positive",
+    "hash": "0x4ce0c27b7a4d2aee532a58ec366fd325282b9c0b20fe7811806d7b13f8fb873b",
+    "fee_budget_wei": "412720800010352"
+  },
+  "failure": {
+    "hash": "0x4ce0c27b7a4d2aee532a58ec366fd325282b9c0b20fe7811806d7b13f8fb873b",
+    "status": "FINALIZED",
+    "outcome": "undetermined",
+    "reason": "Validators disagreed on free-form quote selection; not an accepted resolution."
+  },
+  "recovery": {
+    "state": "challenged",
+    "policy": "After review_deadline, settle using prior review and withdraw fixed customer credit",
+    "signing_keys": "Windows-user-encrypted outside repository at F:/codex/servicecredit-local",
+    "note": "Superseded controlled test instance; not advertised as a completed workflow."
+  }
+}

@@ -65,7 +65,7 @@ def mocks(vm, doc=None, result=None, status=200, raw=None):
     vm.clear_mocks()
     body = raw if raw is not None else dump(doc or DOC)
     vm.mock_web(re.escape(URL), {"status": status, "body": body})
-    vm.mock_llm("SERVICECREDIT_REVIEW", json.dumps(json.dumps(result or {"relation": "outage", "quote": REPORT})))
+    vm.mock_llm("SERVICECREDIT_REVIEW", json.dumps(json.dumps(result or {"relation": "outage"})))
     return dump([{"url": URL, "sha256": sha(body)}])
 
 
@@ -238,6 +238,15 @@ def test_challenge_consensus_and_no_outsider_grief(env):
     assert len(record(c, aid)["rounds"]) == 2
     c.settle_agreement(aid)
     assert c.credit_of(C) == "100"
+
+
+def test_quote_is_generated_from_full_report_not_model_prose(env):
+    vm, c = env
+    aid, _ = claimed(vm, c)
+    c.assess_claim(aid)
+    finding = record(c, aid)["rounds"][0]["result"]["findings"][0]
+    assert finding["quote"] == REPORT
+    assert vm.run_validator() is True
 
 
 @pytest.mark.parametrize("stage", ["offered", "active", "claimed", "challenged"])

@@ -16,6 +16,7 @@ jobs:
         env:
           GENVM_VERSION: v0.6.0-rc19
       - run: python -m py_compile contracts/service_credit.py
+      - run: genvm-lint lint contracts/service_credit.py
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
