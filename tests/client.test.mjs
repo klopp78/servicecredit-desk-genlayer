@@ -1,0 +1,8 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {canonical,assertFinal,exactAmount,address,verifyCreated} from '../src/core.js';
+test('acceptance alone is never success',()=>{for(const statusName of ['ACCEPTED','PENDING','UNDETERMINED'])assert.throws(()=>assertFinal({statusName}));assert.throws(()=>assertFinal({statusName:'FINALIZED',lifecycle:{state:'finalized',outcome:'accepted'},txExecutionResultName:'FINISHED_WITH_ERROR'}));assertFinal({statusName:'FINALIZED',lifecycle:{state:'finalized',outcome:'accepted'},txExecutionResultName:'FINISHED_WITH_RETURN'});});
+test('monetary inputs fail closed',()=>{for(const v of ['0','-1','1e3','0.0000000000000000001','01','1.000000000000000001','NaN'])assert.throws(()=>exactAmount(v));assert.equal(exactAmount('0.001'),1000000000000000n);});
+test('ASCII canonical commitments match Python',()=>{assert.equal(canonical({z:'é🙂',a:1}),'"bad"'.replace('"bad"','{"a":1,"z":"\\u00e9\\ud83d\\ude42"}'));assert.equal(canonical({b:[2,{z:1,a:2}],a:1}),'{"a":1,"b":[2,{"a":2,"z":1}]}');});
+test('transaction-specific create readback under concurrent creates',()=>{const p='0x'+'1'.repeat(40),c='0x'+'2'.repeat(40),terms={service:'A',customer:c},r={id:'this',state:'offered',terms:{...terms,provider:p,bond_wei:'100'}};verifyCreated(r,'this',p,c,100n,terms);assert.throws(()=>verifyCreated({...r,id:'latest-other'},'this',p,c,100n,terms));assert.throws(()=>verifyCreated(r,'this',p,c,200n,terms));assert.throws(()=>verifyCreated(r,'this',p,c,100n,{...terms,service:'changed'}));});
+test('nonzero exact addresses',()=>{assert.throws(()=>address('0x'+'0'.repeat(40)));assert.throws(()=>address('123'));});

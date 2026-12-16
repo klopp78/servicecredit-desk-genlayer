@@ -1,0 +1,24 @@
+name: Contract and client behavior
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  behavior:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-test.txt
+      - run: python -m pytest tests -q
+        env:
+          GENVM_VERSION: v0.6.0-rc19
+      - run: python -m py_compile contracts/service_credit.py
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run build
