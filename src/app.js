@@ -2,7 +2,7 @@ import './style.css';
 import {createIcons,Wallet,ExternalLink,List,Plus,ArrowDownToLine,RefreshCw,ChevronLeft,ChevronRight,Check,ScanSearch,Scale,FileJson,FlaskConical,LockKeyhole} from 'lucide';
 import {createClient, MessageType, encodeExternalMessageFeeParams} from 'genlayer-js';
 import {studionet} from 'genlayer-js/chains';
-import {formatEther} from 'viem';
+import {formatEther,getAddress} from 'viem';
 import {VERSION,assertFinal,exactAmount,address,expectedState,verifyCreated,canonical} from './core.js';
 const icons={Wallet,ExternalLink,List,Plus,ArrowDownToLine,RefreshCw,ChevronLeft,ChevronRight,Check,ScanSearch,Scale,FileJson,FlaskConical,LockKeyhole};
 const $=id=>document.getElementById(id), reader=createClient({chain:studionet});
@@ -15,7 +15,7 @@ function say(s){$('notice').textContent=s;}
 function tab(name){document.querySelectorAll('.view').forEach(v=>v.hidden=v.id!==name);document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));}
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));tab('registry');iconsNow();
 async function guard(fn){if(busy)return;busy=true;document.querySelectorAll('button').forEach(b=>b.disabled=true);try{await fn();}catch(e){say(e.shortMessage||e.message||String(e));}finally{busy=false;document.querySelectorAll('button').forEach(b=>b.disabled=false);}}
-function contract(){return address($('contract').value.trim());}
+function contract(){const value=$('contract').value.trim();address(value);return getAddress(value.toLowerCase());}
 function aid(){const id=$('agreementId').value.trim();if(!/^sla_[a-f0-9]{64}$/.test(id))throw Error('Load a valid agreement ID.');return id;}
 async function read(name,args=[]){return reader.readContract({address:contract(),functionName:name,args,transactionHashVariant:'latest-final'});}
 async function version(){if(await read('get_version')!==VERSION)throw Error('Wrong network or contract version.');$('explorer').href='https://explorer-studio.genlayer.com/address/'+contract();localStorage.setItem('servicecredit.contract',contract());}
