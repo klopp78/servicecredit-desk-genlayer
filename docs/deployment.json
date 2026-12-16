@@ -1,1 +1,1 @@
-{"chain_id":61999,"version":"servicecredit.v1","address":"","agreement_id":"","status":"not_deployed"}
+{"chain_id":61999,"version":"servicecredit.v1","address":"0x80eC5C5A6C555a601262497a4628090E7D7E227a","agreement_id":"","deployment_tx":"0xc5ce44f6fc00ee22e6fff8fe4c68f3f986dceb6fbdfb510639f8cd8ac3af5c94","status":"deployed_workflow_verification_pending"}

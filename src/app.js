@@ -1,9 +1,10 @@
 import './style.css';
-import {createIcons,icons} from 'lucide';
+import {createIcons,Wallet,ExternalLink,List,Plus,ArrowDownToLine,RefreshCw,ChevronLeft,ChevronRight,Check,ScanSearch,Scale,FileJson,FlaskConical,LockKeyhole} from 'lucide';
 import {createClient, MessageType, encodeExternalMessageFeeParams} from 'genlayer-js';
 import {studionet} from 'genlayer-js/chains';
 import {formatEther} from 'viem';
 import {VERSION,assertFinal,exactAmount,address,expectedState,verifyCreated,canonical} from './core.js';
+const icons={Wallet,ExternalLink,List,Plus,ArrowDownToLine,RefreshCw,ChevronLeft,ChevronRight,Check,ScanSearch,Scale,FileJson,FlaskConical,LockKeyhole};
 const $=id=>document.getElementById(id), reader=createClient({chain:studionet});
 let client,provider,account,loaded,offset=0,busy=false,deployment={};
 try{deployment=await (await fetch('./deployment.json',{cache:'no-store'})).json();}catch{}
