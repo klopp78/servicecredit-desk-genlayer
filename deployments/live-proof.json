@@ -1,0 +1,35 @@
+{
+  "chain_id": 61999,
+  "contract": "0xFb49eC9C8FCCEd588d662405209A137ca40670b3",
+  "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+  "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+  "scope": "Controlled fictional SLA demonstration, both operator-owned wallets. Not real incident data, users or mainnet assets.",
+  "transactions": [],
+  "step": "prepared",
+  "refs": [
+    {
+      "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json",
+      "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7"
+    }
+  ],
+  "terms": {
+    "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+    "service": "ServiceCredit Demo API",
+    "definition": "All requests to the named API fail due to service unavailability. Planned maintenance and degraded-but-available operation do not qualify.",
+    "period_start": 1797368400,
+    "period_end": 1797555002,
+    "threshold_seconds": 600,
+    "sources": [
+      "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+    ],
+    "challenge_seconds": 600
+  },
+  "nonce": "controlled-sdk-20261216-1",
+  "agreement_id": "sla_7f705499b363135c5d39a0c2fb883c6279f725796f412f139dac49e1a6995326",
+  "pending": {
+    "method": "create_agreement",
+    "label": "positive",
+    "hash": "0x10e69576f033953ec12d37af148b59b9bf78781433bd5ff9f0cbc596479db158",
+    "fee_budget_wei": "378548400010352"
+  }
+}

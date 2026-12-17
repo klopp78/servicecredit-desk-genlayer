@@ -19,6 +19,10 @@ async function actor(name){const f=local+'/'+name+'.dpapi';let key;if(existsSync
 const provider=await actor('provider'),customer=await actor('customer'),reader=createClient({chain:studionet});
 const progressPath=new URL('deployments/live-proof.json',root);let proof=existsSync(progressPath)?JSON.parse(await readFile(progressPath,'utf8')):{chain_id:61999,contract:config.address,provider:provider.account.address.toLowerCase(),customer:customer.account.address.toLowerCase(),scope:'Controlled fictional SLA demonstration, both operator-owned wallets. Not real incident data, users or mainnet assets.',transactions:[],step:'new'};
 assert.equal(proof.provider,provider.account.address.toLowerCase());assert.equal(proof.customer,customer.account.address.toLowerCase());
+assert.equal(proof.contract,config.address);
+const archivedPath=new URL('deployments/attempt-1.json',root);
+const archived=existsSync(archivedPath)?JSON.parse(await readFile(archivedPath,'utf8')):null;
+const archivedFees=archived?archived.transactions.reduce((n,t)=>n+BigInt(t.fee_budget_wei||0),BigInt(archived.pending?.fee_budget_wei||0)):0n;
 const save=()=>writeFile(progressPath,JSON.stringify(proof,null,2)+'\n');
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 async function paced(fn){for(let i=0;i<4;i++){try{return await fn();}catch(e){if(!/rate limit/i.test(e.message))throw e;await pause(65000);}}throw Error('Public RPC rate limit persists; no duplicate transaction was sent.');}
@@ -31,7 +35,7 @@ async function send(client,method,args,value=0n,expectedFailure=false,extra={}){
  let pending=proof.pending;
  if(pending){assert.equal(pending.method,method);assert.equal(pending.label,label);}else{
  const estimate=await paced(()=>client.estimateTransactionFeesForWrite({...request,...extra}));
- const spent=proof.transactions.reduce((n,x)=>n+BigInt(x.fee_budget_wei||0),0n);
+ const spent=proof.transactions.reduce((n,x)=>n+BigInt(x.fee_budget_wei||0),archivedFees);
  if(BigInt(estimate.feeValue)>5000000000000000n||spent+BigInt(estimate.feeValue)>10000000000000000n)throw Error('0.01 test GEN aggregate fee cap exceeded; stopped before signing.');
  if(value>1000000000000000n)throw Error('0.001 test GEN bond cap exceeded.');
  const hash=await paced(()=>client.writeContract({...request,fees:{distribution:estimate.distribution,feeValue:estimate.feeValue,messageAllocations:estimate.messageAllocations}}));

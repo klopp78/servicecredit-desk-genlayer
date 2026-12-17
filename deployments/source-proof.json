@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-16T15:30:24.439Z",
+  "checked_at": "2026-12-17T00:49:54.524Z",
   "chain_id": 61999,
-  "address": "0x80eC5C5A6C555a601262497a4628090E7D7E227a",
-  "source_sha256": "6b5b616a1ea51a38ad15e65893197ee9aa9a0ed81e2afe3803a6fe22189d93f6",
+  "address": "0xFb49eC9C8FCCEd588d662405209A137ca40670b3",
+  "source_sha256": "de9336dedc415e713ec8af53320b3586f649fe4caa8691a3d78792937dfbff28",
   "source_matched": true,
-  "deployment_tx": "0xc5ce44f6fc00ee22e6fff8fe4c68f3f986dceb6fbdfb510639f8cd8ac3af5c94",
+  "deployment_tx": "0xbd02f959aeb49c501ef15282100385fd9ab138574b6449a1e62c2980a5be8c27",
   "deployment_status": "FINALIZED",
   "execution": "FINISHED_WITH_RETURN",
   "scope": "Controlled testnet demonstration. No real service, organic users or mainnet assets."
