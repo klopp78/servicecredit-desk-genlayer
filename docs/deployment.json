@@ -1,1 +1,8 @@
-{"chain_id":61999,"version":"servicecredit.v1.1","address":"0xFb49eC9C8FCCEd588d662405209A137ca40670b3","agreement_id":"","deployment_tx":"0xbd02f959aeb49c501ef15282100385fd9ab138574b6449a1e62c2980a5be8c27","status":"deployed_workflow_verification_pending"}
+{
+  "chain_id": 61999,
+  "version": "servicecredit.v1.1",
+  "address": "0xFb49eC9C8FCCEd588d662405209A137ca40670b3",
+  "agreement_id": "sla_7f705499b363135c5d39a0c2fb883c6279f725796f412f139dac49e1a6995326",
+  "deployment_tx": "0xbd02f959aeb49c501ef15282100385fd9ab138574b6449a1e62c2980a5be8c27",
+  "status": "controlled_workflow_paid"
+}

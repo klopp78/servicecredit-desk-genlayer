@@ -1,7 +1,7 @@
 # Validation scope
 
 - Official GenLayer Direct Mode (`genlayer-test` 0.30.0), pinned runner: **55 passed**.
-- Client logic: **6 passed**, covering finality, units, canonical encoding, concurrent-create binding, wallet addresses and action preflight.
+- Client logic: **8 passed**, covering finality, units, canonical encoding, concurrent-create binding, wallet addresses, action preflight and saved-action recovery.
 - `genvm-lint` 0.11.0 AST lint: **passed (3 checks)**.
 - Full GenVM SDK semantic validation: **blocked**, not passed. Published linter SDK bundle reports missing archive `runners/py-genlayer/kz/ybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0.tar`.
 - Actual Studio full-consensus deployment: FINALIZED / FINISHED_WITH_RETURN. Exact normalized source equality independently checked with read-only `getContractCode`; see `source-proof.json`.

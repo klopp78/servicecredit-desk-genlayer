@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-12-17T00:57:47.912Z",
+  "address": "0xFb49eC9C8FCCEd588d662405209A137ca40670b3",
+  "agreement_id": "sla_7f705499b363135c5d39a0c2fb883c6279f725796f412f139dac49e1a6995326",
+  "transactions": [
+    {
+      "method": "create_agreement",
+      "hash": "0x10e69576f033953ec12d37af148b59b9bf78781433bd5ff9f0cbc596479db158",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "accept_agreement",
+      "hash": "0xa7f3def07fac7a30a3548547ce912a1e50d79a194cedd65248f85ec1516fc31f",
+      "sender": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "file_claim",
+      "hash": "0xd1d4b3aa50b31ec436a16e6290b5eedbd0b98f576a723226f19291636bcbfb2f",
+      "sender": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "assess_claim",
+      "hash": "0x35c4a014ca7695c9d977d6933305910edce5aaec1e5d542e23a0f5e2b5cf4032",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "challenge_claim",
+      "hash": "0x1955db19bbd49ecfacde74a51d337be5be7a94bb10a0468e075939853c96340c",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "assess_claim",
+      "hash": "0x90ba990c63f03d141e92cb59fe4eefa008b5c1603eab518790599cd5bed1cd07",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "settle_agreement",
+      "hash": "0xf5bfd630f5d7c943f055fbd731d8cfa97c2d96bd61b080323587b9d94a9b2f5b",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "withdraw_credit",
+      "hash": "0x0e1628ee293ca367b1fbd37021986df9500cadc2b17348f515e36873a415940f",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    }
+  ],
+  "scope": "Controlled fictional SLA demonstration, both operator-owned wallets. Not real incident data, users or mainnet assets.",
+  "state": "settled",
+  "verdict": "compensate",
+  "recipient": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+  "payment_observation": {
+    "before_wei": "39685443499996473",
+    "after_wei": "40685443499996473",
+    "delta_wei": "1000000000000000",
+    "sponsor_is_not_recipient": true
+  }
+}

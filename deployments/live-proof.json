@@ -4,8 +4,401 @@
   "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
   "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
   "scope": "Controlled fictional SLA demonstration, both operator-owned wallets. Not real incident data, users or mainnet assets.",
-  "transactions": [],
-  "step": "prepared",
+  "transactions": [
+    {
+      "method": "create_agreement",
+      "label": "positive",
+      "hash": "0x10e69576f033953ec12d37af148b59b9bf78781433bd5ff9f0cbc596479db158",
+      "fee_budget_wei": "378548400010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "1000000000000000",
+      "fees": {
+        "deposit": "378548400010352",
+        "userValue": "1000000000000000",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94637100000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78640250000000",
+          "storageFeeUsed": "12250000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "5",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "5",
+              "maxValidatorTimeunits": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "accept_agreement",
+      "label": "positive",
+      "hash": "0xa7f3def07fac7a30a3548547ce912a1e50d79a194cedd65248f85ec1516fc31f",
+      "fee_budget_wei": "378538800010352",
+      "sender": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "378538800010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94634700000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78638250000000",
+          "storageFeeUsed": "10250000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "3",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "3",
+              "maxValidatorTimeunits": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "file_claim",
+      "label": "positive",
+      "hash": "0xd1d4b3aa50b31ec436a16e6290b5eedbd0b98f576a723226f19291636bcbfb2f",
+      "fee_budget_wei": "378547200010352",
+      "sender": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "378547200010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94636800000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78640000000000",
+          "storageFeeUsed": "12000000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "4",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "4",
+              "maxValidatorTimeunits": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "assess_claim",
+      "label": "initial",
+      "hash": "0x35c4a014ca7695c9d977d6933305910edce5aaec1e5d542e23a0f5e2b5cf4032",
+      "fee_budget_wei": "401895600010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "401895600010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "100473900000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "83504250000000",
+          "storageFeeUsed": "32250000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "4",
+          "validatorTimeunitsUsed": "9",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "4",
+              "validatorTimeunits": "9",
+              "maxValidatorTimeunits": "3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "challenge_claim",
+      "label": "positive",
+      "hash": "0x1955db19bbd49ecfacde74a51d337be5be7a94bb10a0468e075939853c96340c",
+      "fee_budget_wei": "378652800010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "378652800010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94663200000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78662000000000",
+          "storageFeeUsed": "34000000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "6",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "6",
+              "maxValidatorTimeunits": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "assess_claim",
+      "label": "positive",
+      "hash": "0x90ba990c63f03d141e92cb59fe4eefa008b5c1603eab518790599cd5bed1cd07",
+      "fee_budget_wei": "422901600010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "422901600010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "105725400000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "87880500000000",
+          "storageFeeUsed": "64500000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "5",
+          "validatorTimeunitsUsed": "11",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "5",
+              "validatorTimeunits": "11",
+              "maxValidatorTimeunits": "4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "settle_agreement",
+      "label": "positive",
+      "hash": "0xf5bfd630f5d7c943f055fbd731d8cfa97c2d96bd61b080323587b9d94a9b2f5b",
+      "fee_budget_wei": "378808800010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "378808800010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "94702200000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78694500000000",
+          "storageFeeUsed": "66500000000",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "4",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "4",
+              "maxValidatorTimeunits": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "withdraw_credit",
+      "label": "positive",
+      "hash": "0x0e1628ee293ca367b1fbd37021986df9500cadc2b17348f515e36873a415940f",
+      "fee_budget_wei": "639794400010352",
+      "sender": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN",
+      "user_value_wei": "0",
+      "fees": {
+        "deposit": "639794400010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "152448600000000",
+          "totalMessageFees": "30000000000000",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "126304500000000",
+          "storageFeeUsed": "500000000",
+          "messageFeesConsumed": "25000000000000",
+          "messageFeesBudgetTotal": "30000000000000",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "3",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "3",
+              "maxValidatorTimeunits": "1"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "step": "paid",
   "refs": [
     {
       "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json",
@@ -26,10 +419,184 @@
   },
   "nonce": "controlled-sdk-20261216-1",
   "agreement_id": "sla_7f705499b363135c5d39a0c2fb883c6279f725796f412f139dac49e1a6995326",
-  "pending": {
-    "method": "create_agreement",
-    "label": "positive",
-    "hash": "0x10e69576f033953ec12d37af148b59b9bf78781433bd5ff9f0cbc596479db158",
-    "fee_budget_wei": "378548400010352"
-  }
+  "pending": null,
+  "recipient_before_wei": "39685443499996473",
+  "recipient_after_wei": "40685443499996473",
+  "payment_verified": true,
+  "agreement": {
+    "accepted_at": 1797468691,
+    "challenge": "Confirm this is an unplanned outage, not partial degradation.",
+    "challenge_deadline": 1797469398,
+    "challenge_refs": [
+      {
+        "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+        "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+      }
+    ],
+    "created_at": 1797468606,
+    "id": "sla_7f705499b363135c5d39a0c2fb883c6279f725796f412f139dac49e1a6995326",
+    "incident": "demo-001",
+    "record_hash": "2fc91090f9c170c48a627171b07922ed29a705bb89991e03b065bd1e91d9de37",
+    "refs": [
+      {
+        "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+        "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+      }
+    ],
+    "review_deadline": 1797472452,
+    "rounds": [
+      {
+        "assessed_at": 1797468798,
+        "bundle": {
+          "agreement_id": "sla_7f705499b363135c5d39a0c2fb883c6279f725796f412f139dac49e1a6995326",
+          "challenge": "",
+          "incident": "demo-001",
+          "refs": [
+            {
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            }
+          ],
+          "terms": {
+            "accept_deadline": 1797555002,
+            "bond_wei": "1000000000000000",
+            "challenge_seconds": 600,
+            "claim_deadline": 1797641402,
+            "contract": "0xfb49ec9c8fcced588d662405209a137ca40670b3",
+            "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+            "definition": "All requests to the named API fail due to service unavailability. Planned maintenance and degraded-but-available operation do not qualify.",
+            "period_end": 1797555002,
+            "period_start": 1797368400,
+            "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+            "recovery": "unreviewed_or_inconclusive_refunds_provider; stalled_challenge_uses_prior_review",
+            "schema": "servicecredit.v1.1",
+            "service": "ServiceCredit Demo API",
+            "source_trust": "bilaterally_allowlisted_urls_not_independent_or_issuer_authenticated",
+            "sources": [
+              "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            ],
+            "threshold_seconds": 600
+          },
+          "terms_hash": "b5b8ceeb8ac9fc0671abe9da72482403259da37de31be7fad6210269d6b9c885"
+        },
+        "result": {
+          "bundle_hash": "21837c8b7a4725482dda5ca418f536b2ab9e17a9b38a6d65502ccf5d3186e962",
+          "findings": [
+            {
+              "body": "{\"service\":\"ServiceCredit Demo API\",\"incident_id\":\"demo-001\",\"started_at\":1797372000,\"ended_at\":1797372900,\"unavailable_seconds\":900,\"report\":\"CONTROLLED TEST FIXTURE, not a real service incident. ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation. Service was fully restored at the stated end time.\"}\n",
+              "expected_sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "outage_seconds": 900,
+              "quote": "CONTROLLED TEST FIXTURE, not a real service incident. ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation. Service was fully restored at the stated end time.",
+              "reason": "reviewed",
+              "relation": "outage",
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "status": 200,
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            }
+          ],
+          "verdict": "compensate"
+        },
+        "review_hash": "8c2cc51e38278e62e84238c3ac6383375177b9b532021d6725e00b454978e5a9"
+      },
+      {
+        "assessed_at": 1797468908,
+        "bundle": {
+          "agreement_id": "sla_7f705499b363135c5d39a0c2fb883c6279f725796f412f139dac49e1a6995326",
+          "challenge": "Confirm this is an unplanned outage, not partial degradation.",
+          "incident": "demo-001",
+          "refs": [
+            {
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            },
+            {
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            }
+          ],
+          "terms": {
+            "accept_deadline": 1797555002,
+            "bond_wei": "1000000000000000",
+            "challenge_seconds": 600,
+            "claim_deadline": 1797641402,
+            "contract": "0xfb49ec9c8fcced588d662405209a137ca40670b3",
+            "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+            "definition": "All requests to the named API fail due to service unavailability. Planned maintenance and degraded-but-available operation do not qualify.",
+            "period_end": 1797555002,
+            "period_start": 1797368400,
+            "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+            "recovery": "unreviewed_or_inconclusive_refunds_provider; stalled_challenge_uses_prior_review",
+            "schema": "servicecredit.v1.1",
+            "service": "ServiceCredit Demo API",
+            "source_trust": "bilaterally_allowlisted_urls_not_independent_or_issuer_authenticated",
+            "sources": [
+              "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            ],
+            "threshold_seconds": 600
+          },
+          "terms_hash": "b5b8ceeb8ac9fc0671abe9da72482403259da37de31be7fad6210269d6b9c885"
+        },
+        "result": {
+          "bundle_hash": "eac240eaf276707ad3aaecbe0bef36ff72c210f2b76d10c1b3dfa7b560073089",
+          "findings": [
+            {
+              "body": "{\"service\":\"ServiceCredit Demo API\",\"incident_id\":\"demo-001\",\"started_at\":1797372000,\"ended_at\":1797372900,\"unavailable_seconds\":900,\"report\":\"CONTROLLED TEST FIXTURE, not a real service incident. ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation. Service was fully restored at the stated end time.\"}\n",
+              "expected_sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "outage_seconds": 900,
+              "quote": "CONTROLLED TEST FIXTURE, not a real service incident. ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation. Service was fully restored at the stated end time.",
+              "reason": "reviewed",
+              "relation": "outage",
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "status": 200,
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            },
+            {
+              "body": "{\"service\":\"ServiceCredit Demo API\",\"incident_id\":\"demo-001\",\"started_at\":1797372000,\"ended_at\":1797372900,\"unavailable_seconds\":900,\"report\":\"CONTROLLED TEST FIXTURE, not a real service incident. ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation. Service was fully restored at the stated end time.\"}\n",
+              "expected_sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "outage_seconds": 900,
+              "quote": "CONTROLLED TEST FIXTURE, not a real service incident. ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation. Service was fully restored at the stated end time.",
+              "reason": "reviewed",
+              "relation": "outage",
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "status": 200,
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            }
+          ],
+          "verdict": "compensate"
+        },
+        "review_hash": "346bebe659528a03712835ef8270fea025663f1b86ba67cb8de0ebe0634e5280"
+      }
+    ],
+    "settlement": {
+      "amount_wei": "1000000000000000",
+      "reason": "consensus_review",
+      "recipient": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "settled_at": 1797468958,
+      "verdict": "compensate"
+    },
+    "state": "settled",
+    "terms": {
+      "accept_deadline": 1797555002,
+      "bond_wei": "1000000000000000",
+      "challenge_seconds": 600,
+      "claim_deadline": 1797641402,
+      "contract": "0xfb49ec9c8fcced588d662405209a137ca40670b3",
+      "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "definition": "All requests to the named API fail due to service unavailability. Planned maintenance and degraded-but-available operation do not qualify.",
+      "period_end": 1797555002,
+      "period_start": 1797368400,
+      "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "recovery": "unreviewed_or_inconclusive_refunds_provider; stalled_challenge_uses_prior_review",
+      "schema": "servicecredit.v1.1",
+      "service": "ServiceCredit Demo API",
+      "source_trust": "bilaterally_allowlisted_urls_not_independent_or_issuer_authenticated",
+      "sources": [
+        "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+      ],
+      "threshold_seconds": 600
+    },
+    "terms_hash": "b5b8ceeb8ac9fc0671abe9da72482403259da37de31be7fad6210269d6b9c885",
+    "updated_at": 1797468958
+  },
+  "checked_at": "2026-12-17T00:57:31.544Z"
 }

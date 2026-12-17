@@ -13,3 +13,8 @@ export function preflight(method,r,caller,now=Math.floor(Date.now()/1000)){
  if(method==='assess_claim'&&(!['claimed','challenged'].includes(state)||now>=r.review_deadline))throw Error('No open claim or challenge is available for review.');
  if(method==='settle_agreement'&&!(state==='resolved'||state==='reviewed'&&now>=r.challenge_deadline||state==='challenged'&&now>=r.review_deadline||state==='claimed'&&now>=r.review_deadline||state==='offered'&&now>=t.accept_deadline||state==='active'&&now>=t.claim_deadline))throw Error('The agreement is not yet settleable.');
 }
+export function verifySavedTerminal(r,p){
+ if(r?.statusName!=='FINALIZED'||r?.lifecycle?.state!=='finalized')throw Error('The saved transaction is not terminal; no new write is enabled.');
+ if(r.to_address?.toLowerCase()!==p.contract.toLowerCase()||p.account&&r.from_address?.toLowerCase()!==p.account.toLowerCase())throw Error('Saved transaction identity mismatch.');
+ return r.lifecycle.outcome==='accepted'&&r.txExecutionResultName==='FINISHED_WITH_RETURN';
+}

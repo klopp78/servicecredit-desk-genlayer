@@ -33,11 +33,15 @@ Sources are **bilaterally approved reporting endpoints**. Their hostname is pars
 
 Both timestamps are integer Unix seconds and must lie within the agreement coverage. The positive interval bounds the nonnegative unavailability count. Boolean/floating-point durations are rejected. A qualifying decision requires every report to be valid and every independently interpreted outcome to agree. Disagreement, malformed model output, unsupported exact quotes or prompt-injection text without factual support cannot establish a qualifying outage. LLM interpretation remains fallible; approved sources and human-readable immutable terms are part of the trust model.
 
+In v1.1 the model returns only a fixed relation category. The exported quote is generated deterministically from the entire report (maximum 1,000 UTF-8 bytes), rather than asking different models to select identical free-form excerpts. Identical source commitments in an original claim and its challenge are evaluated once per round; the complete original and challenge reference lists and objection remain bound in the bundle. The objection is included in the semantic review, and narrative/structured duration contradictions must be treated as inconclusive. This corrects an observed v1.0 challenge-resolution disagreement, preserved in `deployments/attempt-1.json` rather than mislabeled as success.
+
 The public `fixtures/demo-incident.json` is a **controlled fictional outage**, served from this repository. Both role wallets belong to the project operator. It proves test workflow execution, not independent monitoring, customers, production availability or organic usage.
 
 ## Frontend and finality
 
 The browser uses `genlayer-js` 2.0.0, not ordinary ethers ABI calls. It verifies wallet network and contract version, estimates fees, shows value and wei before signing, waits for FINALIZED + accepted lifecycle + FINISHED_WITH_RETURN, then reads exact finalized state. Creation derives a provider/contract/nonce-specific ID before sending and checks every submitted term on readback, even with concurrent creates. A saved pending transaction is shown after reload for inspection, not automatically resent. Discovery uses bounded pagination.
+
+An unresolved saved action blocks new signatures. The Verify saved transaction control checks terminal state, contract and sender binding, reloads the agreement, and distinguishes a successful execution from a terminal failure before releasing the saved action. The frontend also checks role, agreement state and deadline before requesting a signature. Contract checks remain authoritative.
 
 ## Reproduce
 
@@ -53,6 +57,8 @@ GENVM_VERSION=v0.6.0-rc19 python -m pytest tests -q
 ```
 
 The official Direct Mode tests execute the submitted Python class, not a separate JavaScript model. They mock web/LLM host services and explicitly test captured validator functions, hostile callers, complete commitments, schema failures, zero/wrong-unit bonds, replay, all timeout states and credit isolation. Transfer-host tests are labeled as simulations; they do not prove network delivery or chain-layer atomicity. Live deployment evidence must separately prove actual recipient balance changes. Python compilation is not full GenVM semantic linting.
+
+Current local validation: **55 official Direct Mode tests, 8 client tests, 3 GenVM AST lint checks**. Full semantic lint is blocked by a missing pinned runner in the linter's published SDK bundle; it is not reported as passed. See [validation scope](deployments/validation.md). The live harness uses fresh, isolated test accounts through the supported SDK; no Studio or user wallet private key was exported. Browser OKX connection was denied, so no OKX-signed write is claimed for this session.
 
 ## Deployment procedure
 
