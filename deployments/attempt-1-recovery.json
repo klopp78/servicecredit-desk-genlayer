@@ -1,12 +1,134 @@
 {
   "contract": "0x80eC5C5A6C555a601262497a4628090E7D7E227a",
   "agreement_id": "sla_3b7a55e8d510eba9337d6cc2a227a497067db6c99a49822118209aa876c40179",
-  "transactions": [],
+  "transactions": [
+    {
+      "method": "settle_agreement",
+      "hash": "0x37d510dcd0f7d2a2888059cd57bea7cc278421d54d163f072caae2aac0e13907",
+      "fee_budget_wei": "378658800010352",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "withdraw_credit",
+      "hash": "0x6834d5e5ebe73af0edc113096a6a1ac7c1bb89e2b71ecb6fbc07982c26dbe980",
+      "fee_budget_wei": "639794400010352",
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_RETURN"
+    }
+  ],
   "scope": "Timeout recovery of superseded controlled test bond; not the submitted v1.1 workflow.",
   "real_deadline": 1797439175,
-  "pending": {
-    "method": "settle_agreement",
-    "hash": "0x37d510dcd0f7d2a2888059cd57bea7cc278421d54d163f072caae2aac0e13907",
-    "fee_budget_wei": "378658800010352"
-  }
+  "pending": null,
+  "recipient_before_wei": "40685443499996473",
+  "recipient_after_wei": "41685443499996473",
+  "agreement": {
+    "accepted_at": 1797435404,
+    "challenge": "Confirm this is an unplanned outage, not partial degradation.",
+    "challenge_deadline": 1797436123,
+    "challenge_refs": [
+      {
+        "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+        "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+      }
+    ],
+    "created_at": 1797435350,
+    "id": "sla_3b7a55e8d510eba9337d6cc2a227a497067db6c99a49822118209aa876c40179",
+    "incident": "demo-001",
+    "record_hash": "da5fae43bef5fcc093fddd61074864e832856f94feaafa26a77a4a41c27894b2",
+    "refs": [
+      {
+        "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+        "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+      }
+    ],
+    "review_deadline": 1797439175,
+    "rounds": [
+      {
+        "assessed_at": 1797435523,
+        "bundle": {
+          "agreement_id": "sla_3b7a55e8d510eba9337d6cc2a227a497067db6c99a49822118209aa876c40179",
+          "challenge": "",
+          "incident": "demo-001",
+          "refs": [
+            {
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            }
+          ],
+          "terms": {
+            "accept_deadline": 1797521742,
+            "bond_wei": "1000000000000000",
+            "challenge_seconds": 600,
+            "claim_deadline": 1797608142,
+            "contract": "0x80ec5c5a6c555a601262497a4628090e7d7e227a",
+            "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+            "definition": "All requests to the named API fail due to service unavailability. Planned maintenance and degraded-but-available operation do not qualify.",
+            "period_end": 1797521742,
+            "period_start": 1797368400,
+            "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+            "recovery": "unreviewed_or_inconclusive_refunds_provider; stalled_challenge_uses_prior_review",
+            "schema": "servicecredit.v1",
+            "service": "ServiceCredit Demo API",
+            "source_trust": "bilaterally_allowlisted_urls_not_independent_or_issuer_authenticated",
+            "sources": [
+              "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            ],
+            "threshold_seconds": 600
+          },
+          "terms_hash": "b29fb48b4376283d55590f5b61366379e3393306d0f6de6b972da44d1343d158"
+        },
+        "result": {
+          "bundle_hash": "b83ff9ab6c55249f9f13be86f5851985fc71d5cd7cf298fcfe33915169829b44",
+          "findings": [
+            {
+              "body": "{\"service\":\"ServiceCredit Demo API\",\"incident_id\":\"demo-001\",\"started_at\":1797372000,\"ended_at\":1797372900,\"unavailable_seconds\":900,\"report\":\"CONTROLLED TEST FIXTURE, not a real service incident. ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation. Service was fully restored at the stated end time.\"}\n",
+              "expected_sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "outage_seconds": 900,
+              "quote": "ServiceCredit Demo API was unavailable for 900 seconds. All requests failed with service unavailable responses. This was an unplanned outage, not maintenance or partial degradation.",
+              "reason": "reviewed",
+              "relation": "outage",
+              "sha256": "62908b2598f0e10c3055af8c2c3c3f91f4d0f3e2bce4258436b11cd5a95f02b7",
+              "status": 200,
+              "url": "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+            }
+          ],
+          "verdict": "compensate"
+        },
+        "review_hash": "05931bbda95bb743e7b4922552f9d18067cae3945fff6909dd2627a5a2ebea58"
+      }
+    ],
+    "settlement": {
+      "amount_wei": "1000000000000000",
+      "reason": "stalled_challenge_prior_review",
+      "recipient": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "settled_at": 1797469156,
+      "verdict": "compensate"
+    },
+    "state": "settled",
+    "terms": {
+      "accept_deadline": 1797521742,
+      "bond_wei": "1000000000000000",
+      "challenge_seconds": 600,
+      "claim_deadline": 1797608142,
+      "contract": "0x80ec5c5a6c555a601262497a4628090e7d7e227a",
+      "customer": "0xa2ca0893eddfa2e9683248383d98b0701ca2cc7e",
+      "definition": "All requests to the named API fail due to service unavailability. Planned maintenance and degraded-but-available operation do not qualify.",
+      "period_end": 1797521742,
+      "period_start": 1797368400,
+      "provider": "0x008511cd83546b0fd5336c70c0ba132dbbab2666",
+      "recovery": "unreviewed_or_inconclusive_refunds_provider; stalled_challenge_uses_prior_review",
+      "schema": "servicecredit.v1",
+      "service": "ServiceCredit Demo API",
+      "source_trust": "bilaterally_allowlisted_urls_not_independent_or_issuer_authenticated",
+      "sources": [
+        "https://klopp78.github.io/servicecredit-desk-genlayer/fixtures/demo-incident.json"
+      ],
+      "threshold_seconds": 600
+    },
+    "terms_hash": "b29fb48b4376283d55590f5b61366379e3393306d0f6de6b972da44d1343d158",
+    "updated_at": 1797469156
+  },
+  "payment_verified": true,
+  "checked_at": "2026-12-17T01:00:45.903Z"
 }

@@ -1,0 +1,12 @@
+{
+  "chain_id": 61999,
+  "scope": "All controlled ServiceCredit attempts plus old-bond recovery. Test assets only.",
+  "maximum_total_fee_budget_wei": "10000000000000000",
+  "reserved_fee_budgets_wei": "6703021200165632",
+  "within_cap": true,
+  "new_workflow_payment_verified": true,
+  "old_bond_recovered": true,
+  "old_instance_credit_after_wei": "0",
+  "new_instance_credit_after_wei": "0",
+  "checked_at": "2026-12-17T01:02:25.521Z"
+}
